@@ -156,6 +156,39 @@ footer {
         height: 290px;
     }
 }
+.personal-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.info-box {
+    background: linear-gradient(145deg, #f3e5f5, #ffffff);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #6c348322;
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: translateY(-7px);
+}
+
+.info-box span {
+    font-size: 30px;
+}
+
+.info-box h3 {
+    color: #6c3483;
+    margin: 10px 0;
+}
+
+.info-box p {
+    color: #512e5f;
+    font-weight: bold;
+}
+
 </style>
 </head>
 
@@ -202,6 +235,28 @@ footer {
             and exploring technology.
             This website is my personal portfolio.
         </p>
+
+        <div class="personal-info">
+
+            <div class="info-box">
+                <span>🎂</span>
+                <h3>Age</h3>
+                <p>16 Years</p>
+            </div>
+
+            <div class="info-box">
+                <span>📅</span>
+                <h3>Date of Birth</h3>
+                <p>1 January 2010</p>
+            </div>
+
+            <div class="info-box">
+                <span>🎈</span>
+                <h3>Birth Year</h3>
+                <p>2010</p>
+            </div>
+
+        </div>
     </div>
 </section>
 
