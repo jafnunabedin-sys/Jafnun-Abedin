@@ -219,7 +219,35 @@ body {
 
 .hero img {
     animation: floating 3s ease-in-out infinite;
-}   
+} 
+
+/* Typing Text Animation */
+
+.typing {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #8e44ad;
+    width: 0;
+    max-width: max-content;
+    animation: typing 3s steps(25) forwards,
+               blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+} 
+    
 </style>
 </head>
 
@@ -242,7 +270,7 @@ body {
     <div class="hero-text">
         <h3>Hello, Welcome to My Portfolio!</h3>
 
-        <h1>I'm Jafnun Abedin Niha</h1>
+<h1 class="typing">I'm Jafnun Abedin Niha</h1>
 
         <p>
             I am a student of Rajshahi Cantonment
