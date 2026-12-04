@@ -188,6 +188,7 @@ footer {
     color: #512e5f;
     font-weight: bold;
 }
+    
 /* Page Animation */
 
 @keyframes fadeIn {
@@ -204,6 +205,21 @@ footer {
 body {
     animation: fadeIn 1.2s ease;
 }
+
+ /* Profile Image Animation */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.hero img {
+    animation: floating 3s ease-in-out infinite;
+}   
 </style>
 </head>
 
