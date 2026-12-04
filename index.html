@@ -247,6 +247,35 @@ body {
         border-color: transparent;
     }
 } 
+
+/* Card Hover Animation */
+
+.about,
+.education,
+.skills,
+.info-card {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.about:hover,
+.education:hover,
+.skills:hover,
+.info-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px #8e44ad33;
+} 
+
+/* Button Animation */
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px #8e44ad66;
+}  
     
 </style>
 </head>
