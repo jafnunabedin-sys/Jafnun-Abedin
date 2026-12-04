@@ -359,6 +359,87 @@ body::before {
 @keyframes progressAnimation {
     from { width: 0; }
 }
+
+/* Main Heading */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #684783;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #fbf7f1, #f1e6f7);
+    padding: 70px 8%;
+    border-radius: 25px;
+    margin: 25px;
+}
+
+/* Profile Image */
+.hero img {
+    border: 6px solid white;
+    box-shadow: 0 10px 30px #9b79ad55;
+    border-radius: 25px;
+}
+
+/* Sections */
+section {
+    padding: 65px 8%;
+}
+
+/* Cards */
+.card, .info-card, .skill-interest {
+    background: #fffdfb;
+    border: 1px solid #eadcf1;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px #72518a12;
+    transition: 0.3s;
+}
+
+.card:hover, .info-card:hover, .skill-interest:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px #72518a25;
+}
+
+/* Buttons */
+button, .btn, a.button {
+    background: #79519a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover, a.button:hover {
+    background: #a77bc0;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    background: #684783;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+@media(max-width: 650px) {
+    .hero {
+        margin: 10px;
+        padding: 35px 20px;
+    }
+
+    section {
+        padding: 40px 20px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+}  
     
 </style>
 </head>
