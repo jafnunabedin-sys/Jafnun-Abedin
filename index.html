@@ -276,6 +276,89 @@ body {
     transform: scale(1.08);
     box-shadow: 0 8px 20px #8e44ad66;
 }  
+
+/* ANIMATED BACKGROUND */
+
+body {
+    position: relative;
+    isolation: isolate;
+    background: #f8f5ff;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -50%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 20% 30%, #d8b4fe88, transparent 30%),
+      radial-gradient(circle at 80% 70%, #c084fc66, transparent 30%),
+      radial-gradient(circle at 50% 50%, #f3e8ff, transparent 60%);
+    animation: backgroundMove 12s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundMove {
+    from {
+        transform: translate(-3%, -2%) scale(1);
+    }
+    to {
+        transform: translate(3%, 2%) scale(1.1);
+    }
+}  
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+} 
+
+.progress-section {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffffcc;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #6c348322;
+}
+
+.progress-item {
+    text-align: left;
+    margin: 22px 0;
+}
+
+.progress-item p {
+    color: #512e5f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #eadcf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: var(--level);
+    background: linear-gradient(90deg, #8e44ad, #c084fc);
+    border-radius: 20px;
+    animation: progressAnimation 2s ease;
+}
+
+@keyframes progressAnimation {
+    from { width: 0; }
+}
     
 </style>
 </head>
@@ -313,7 +396,7 @@ body {
     <img src="myphoto.jpg.png" alt="Jafnun Abedin Niha">
 </div>
 
-<section id="about">
+<section id="about" class="reveal">
     <div class="about">
         <h2>About Me</h2>
 
@@ -450,6 +533,40 @@ body {
 
 </div>
 
+<!-- SKILL PROGRESS BAR -->
+
+<div class="progress-section">
+    <h2>My Skill Progress</h2>
+
+    <div class="progress-item">
+        <p>Creativity</p>
+        <div class="progress-bar">
+            <div class="progress-fill" style="--level: 85%"></div>
+        </div>
+    </div>
+
+    <div class="progress-item">
+        <p>Problem Solving</p>
+        <div class="progress-bar">
+            <div class="progress-fill" style="--level: 75%"></div>
+        </div>
+    </div>
+
+    <div class="progress-item">
+        <p>Time Management</p>
+        <div class="progress-bar">
+            <div class="progress-fill" style="--level: 80%"></div>
+        </div>
+    </div>
+
+    <div class="progress-item">
+        <p>Self Learning</p>
+        <div class="progress-bar">
+            <div class="progress-fill" style="--level: 90%"></div>
+        </div>
+    </div>
+</div>
+    
 </section>
 <section id="contact">
     <div class="about">
